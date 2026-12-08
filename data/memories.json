@@ -1,0 +1,84 @@
+{
+  "title": "Momen Kita",
+  "subtitle": "Kumpulan foto yang bikin hari-hari terasa ringan.",
+  "cover": "foto-11.jpg",
+  "memories": [
+    {
+      "photo": "foto-01.jpg",
+      "date": "2026-10-31",
+      "caption": "Senyum manis di sudut restoran.",
+      "id": "54df77cc-31d3-491b-a2cb-c0019cc306b2"
+    },
+    {
+      "photo": "foto-02.jpg",
+      "date": "2026-11-01",
+      "caption": "Selfie berdua dengan filter hati.",
+      "id": "8a60fc33-48cd-461c-9949-c7024860ac4e"
+    },
+    {
+      "photo": "foto-03.jpg",
+      "date": "2026-11-07",
+      "caption": "Berdiri di depan air terjun kecil di tengah hutan.",
+      "id": "1207253d-7089-42ea-8885-b026ba5c874d"
+    },
+    {
+      "photo": "foto-04.jpg",
+      "date": "2026-11-09",
+      "caption": "Selfie santai dengan kacamata.",
+      "id": "ceb52cab-f310-4ac7-b444-b8b38a0b9c47"
+    },
+    {
+      "photo": "foto-05.jpg",
+      "date": "2026-11-09",
+      "caption": "Hijab putih, latar yang tenang.",
+      "id": "4cbc3a34-3289-4cbd-87b4-cf65e86d66c0"
+    },
+    {
+      "photo": "foto-06.jpg",
+      "date": "2026-11-09",
+      "caption": "Batik dan senyum di bawah sinar sore.",
+      "id": "1e53a97b-a17e-49dc-9d9a-a03793ea196b"
+    },
+    {
+      "photo": "foto-07.jpg",
+      "date": "2026-11-10",
+      "caption": "Ketemu lewat layar.",
+      "id": "44f1f3d1-b3cb-4192-9454-ea20db1e7fed"
+    },
+    {
+      "photo": "foto-08.jpg",
+      "date": "2026-11-13",
+      "caption": "Berdua naik motor, helm dan masker lengkap.",
+      "id": "7af8380d-564a-4506-974a-dd442202b256"
+    },
+    {
+      "photo": "foto-10.jpg",
+      "date": "2026-11-19",
+      "caption": "Photobooth: gaya pertama.",
+      "id": "e455b08e-641c-4b2f-aebc-becba87ac32d"
+    },
+    {
+      "photo": "foto-11.jpg",
+      "date": "2026-11-19",
+      "caption": "Photobooth: gaya kedua, dengan es krim.",
+      "id": "0ceb298e-a108-4310-ba47-4f7cf38b8705"
+    },
+    {
+      "photo": "foto-12.jpg",
+      "date": "2026-11-19",
+      "caption": "Photobooth: gaya ketiga.",
+      "id": "06971b08-0951-49be-82cb-a98fa8418c11"
+    },
+    {
+      "photo": "foto-09.jpg",
+      "date": "2026-11-20",
+      "caption": "Pose kaget yang lucu.",
+      "id": "eda68165-c15c-4635-b68a-2257ba0f3615"
+    }
+  ],
+  "about": {
+    "names": "",
+    "since": "",
+    "story": ""
+  }
+}
